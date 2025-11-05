@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabor Cubano - Menú</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Sabor Cubano</h1>
+    <p>Auténtico sabor cubano con pizzas, bolitas y batidos tropicales</p>
+  </header>
+
+  <section class="menu">
+    <h2>Menú</h2>
+
+    <div class="item">
+      <img src="pizza-queso.jpg" alt="Pizza de Queso">
+      <h3>Pizza de Queso</h3>
+      <p>$10.00</p>
+      <input type="number" min="0" value="0" class="cantidad" data-precio="10" data-nombre="Pizza de Queso">
+    </div>
+
+    <div class="item">
+      <img src="pizza-jamon.jpg" alt="Pizza de Jamón">
+      <h3>Pizza de Jamón</h3>
+      <p>$11.00</p>
+      <input type="number" min="0" value="0" class="cantidad" data-precio="11" data-nombre="Pizza de Jamón">
+    </div>
+
+    <div class="item">
+      <img src="pizza-hawaiana.jpg" alt="Pizza Hawaiana">
+      <h3>Pizza Hawaiana</h3>
+      <p>$12.00</p>
+      <input type="number" min="0" value="0" class="cantidad" data-precio="12" data-nombre="Pizza Hawaiana">
+    </div>
+
+    <div class="item">
+      <img src="bolitas.jpg" alt="Bolitas de Queso">
+      <h3>Bolitas de Queso</h3>
+      <p>Raciones: 5 = $4 / 8 = $6 / 16 = $10</p>
+      <select class="cantidad" data-nombre="Bolitas de Queso">
+        <option value="0" data-precio="0">0</option>
+        <option value="4" data-precio="4">5 bolitas ($4)</option>
+        <option value="6" data-precio="6">8 bolitas ($6)</option>
+        <option value="10" data-precio="10">16 bolitas ($10)</option>
+      </select>
+    </div>
+
+    <div class="item">
+      <img src="ensalada.jpg" alt="Ensalada Fría">
+      <h3>Ensalada Fría</h3>
+      <p>$5.00</p>
+      <input type="number" min="0" value="0" class="cantidad" data-precio="5" data-nombre="Ensalada Fría">
+    </div>
+
+    <div class="item">
+      <img src="batido.jpg" alt="Batidos">
+      <h3>Batidos</h3>
+      <p>Guayaba / Mamey / Mango - $4.50</p>
+      <input type="number" min="0" value="0" class="cantidad" data-precio="4.5" data-nombre="Batido">
+    </div>
+  </section>
+
+  <section class="pedido">
+    <h2>Total del pedido</h2>
+    <p id="total">$0.00</p>
+    <button id="enviar">Hacer pedido</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Sabor Cubano — Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
